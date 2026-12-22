@@ -149,6 +149,7 @@ class AIProvider(str, Enum):
     MINIMAX = "minimax"
     DEEPSEEK = "deepseek"
     ATLASCLOUD = "atlascloud"
+    FLUENCE = "fluence"
     OLLAMA = "ollama"
     LITELLM = "litellm"
 
@@ -206,6 +207,11 @@ AI_PROVIDER_DEFAULTS = {
         "model": "deepseek-ai/deepseek-v4-flash",
         "api_key_env": "ATLASCLOUD_API_KEY",
         "base_url": "https://api.atlascloud.ai/v1",
+    },
+    AIProvider.FLUENCE: {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "api_key_env": "FLUENCE_API_KEY",
+        "base_url": "https://api.fluence.cloud/v1",
     },
     AIProvider.OLLAMA: {
         "model": "llama3.1",
