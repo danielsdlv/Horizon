@@ -48,6 +48,7 @@ _DEFAULT_API_KEY_ENVS = {
     AIProvider.MINIMAX: "MINIMAX_API_KEY",
     AIProvider.DEEPSEEK: "DEEPSEEK_API_KEY",
     AIProvider.ATLASCLOUD: "ATLASCLOUD_API_KEY",
+    AIProvider.FLUENCE: "FLUENCE_API_KEY",
 }
 
 
@@ -615,6 +616,7 @@ def _create_single_client(config: AIConfig) -> AIClient:
         AIProvider.MINIMAX,
         AIProvider.DEEPSEEK,
         AIProvider.ATLASCLOUD,
+        AIProvider.FLUENCE,
         AIProvider.OLLAMA,
     }:
         return OpenAIClient(config)
