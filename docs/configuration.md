@@ -153,6 +153,7 @@ Common API key variable names:
 | Doubao | `DOUBAO_API_KEY` |
 | DeepSeek | `DEEPSEEK_API_KEY` |
 | Atlas Cloud | `ATLASCLOUD_API_KEY` |
+| Fluence Inference | `FLUENCE_API_KEY` |
 
 **Anthropic Claude**:
 
@@ -301,6 +302,21 @@ Use the [DashScope compatible-mode](https://help.aliyun.com/zh/dashscope/develop
 ```
 
 Create a key in the [Atlas Cloud console](https://console.atlascloud.ai/api-keys) and set `ATLASCLOUD_API_KEY` in your `.env`. The default `base_url` is `https://api.atlascloud.ai/v1`. Model ids use the `vendor/model` form; list the current ones with `GET https://api.atlascloud.ai/v1/models`.
+
+**Fluence Inference** (OpenAI-compatible API):
+
+```json
+{
+  "ai": {
+    "provider": "fluence",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "api_key_env": "FLUENCE_API_KEY",
+    "throttle_sec": 0
+  }
+}
+```
+
+Create a key at [inference.fluence.cloud/app/keys](https://inference.fluence.cloud/app/keys) and set `FLUENCE_API_KEY` in your `.env`. The default `base_url` is `https://api.fluence.cloud/v1`. Model ids use the `vendor/model` form; list the current ones with `GET https://api.fluence.cloud/v1/models` (no key needed).
 
 **Ollama**:
 
